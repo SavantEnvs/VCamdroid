@@ -1,0 +1,10 @@
+SAVE_DEVICE_STATES=1
+PORT=5000
+
+[DEVICE:Pixel 7]
+fps=30
+res=1280x720
+back_cam=1
+bitrate=4000
+C:Brightness=50
+E:=Sepia
